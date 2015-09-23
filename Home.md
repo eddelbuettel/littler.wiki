@@ -1,4 +1,4 @@
-Littler: Making the command-line more fun and productive with `r`!
+Littler: Making the command-line more fun and productive with `r`
 
 
 ## Miscellaneous
