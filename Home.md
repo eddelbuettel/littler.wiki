@@ -10,4 +10,14 @@ cat(str(argv))
 q("no")
 ```
 
-(Not sure this makes a lot of sense, actually, as `exists("argv")` is always `TRUE` for `r`.)
+(Not sure this makes a lot of sense, actually, as `exists("argv")` is always `TRUE` for `r`. Consider:
+
+```
+edd@don:~$ r -e 'str(commandArgs(TRUE)); str(argv); print(exists("argv"))'
+ chr(0) 
+ NULL
+[1] TRUE
+edd@don:~$ 
+```
+
+Oh well.)
