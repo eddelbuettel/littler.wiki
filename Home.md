@@ -1,6 +1,6 @@
 ## Miscellaneous 
 
-**Porting from `Rscript`**
+### Porting from `Rscript`
 
 Per @jangorecki in [issue ticket #32](https://github.com/eddelbuettel/littler/issues/32) (and slightly edited)
 
