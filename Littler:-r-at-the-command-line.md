@@ -1,4 +1,3 @@
-# Making R at the command Line nore productive and fun!
 
 ## Miscellaneous
 
