@@ -1,4 +1,3 @@
-## Littler: Making the command-line more fun and productive with `r`
 
 ### Porting from `Rscript`
 
